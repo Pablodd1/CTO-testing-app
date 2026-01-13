@@ -1,0 +1,45 @@
+{
+  "name": "vitals-suite",
+  "version": "1.0.0",
+  "description": "Multi-platform vital signs detection app suite with Orbbec Femto Mega support",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:desktop": "npm -w @vitals/shared run build && npm -w @vitals/orbbec run build && npm -w @vitals/desktop run dev",
+    "build:desktop": "npm -w @vitals/shared run build && npm -w @vitals/orbbec run build && npm -w @vitals/desktop run build",
+    "package:desktop": "npm -w @vitals/shared run build && npm -w @vitals/orbbec run build && npm -w @vitals/desktop run package",
+    "test": "npm -w @vitals/shared run test",
+    "typecheck": "npm -w @vitals/shared run build && npm -w @vitals/orbbec run build && npm -w @vitals/shared run typecheck && npm -w @vitals/orbbec run typecheck && npm -w @vitals/desktop run typecheck",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\""
+  },
+  "keywords": [
+    "vital-signs",
+    "telemedicine",
+    "orbbec",
+    "heart-rate",
+    "hrv",
+    "breathing-rate",
+    "electron",
+    "react-native",
+    "hipaa"
+  ],
+  "author": "Vitals Suite Team",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@typescript-eslint/eslint-plugin": "^6.17.0",
+    "@typescript-eslint/parser": "^6.17.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
