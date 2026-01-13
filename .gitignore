@@ -1,0 +1,32 @@
+# dependencies
+node_modules
+
+# builds / output
+dist
+build
+out
+release
+coverage
+*.log
+
+# env
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+
+# Electron
+apps/desktop/.vite
+apps/desktop/.electron
+
+# React Native
+apps/mobile/android/.gradle
+apps/mobile/android/app/build
+apps/mobile/ios/Pods
+apps/mobile/ios/build

@@ -1,0 +1,17 @@
+{
+  "name": "vitals-suite",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "npm run -ws lint",
+    "typecheck": "npm run -ws typecheck",
+    "test": "npm run -ws test",
+    "format": "npm run -ws format"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

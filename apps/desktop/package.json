@@ -1,0 +1,30 @@
+{
+  "name": "@vitals/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/main/main.ts",
+  "scripts": {
+    "dev": "node -e \"console.log('Scaffold: wire up electron + vite dev server')\"",
+    "build": "node -e \"console.log('Scaffold: add electron-vite/electron-builder build')\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node -e \"console.log('no tests')\"",
+    "lint": "node -e \"process.exit(0)\"",
+    "format": "node -e \"process.exit(0)\""
+  },
+  "dependencies": {
+    "@vitals/shared": "workspace:*",
+    "@vitals/signal-processing": "workspace:*",
+    "electron": "^28.3.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.4"
+  }
+}
